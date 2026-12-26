@@ -1,0 +1,34 @@
+{
+  "siteName": "RT 05",
+  "tagline": "Satu Lingkungan RT, satu tujuan.",
+  "description": "Portal informasi warga RT 05 yang dikelola dengan transparan, rapi, dan dapat diperbarui kapan saja melalui panel admin visual.",
+  "logoUrl": "",
+  "faviconUrl": "",
+  "primaryColor": "#c5f06b",
+  "secondaryColor": "#0f2137",
+  "fontFamily": "Plus Jakarta Sans",
+  "containerWidth": "max-w-7xl",
+  "headerStyle": "clean",
+  "headerCtaText": "Admin Panel",
+  "headerCtaUrl": "/admin",
+  "footerText": "© 2026 Company RT 05. Seluruh hak cipta dilindungi.",
+  "footerTagline": "Warga RT 5 selalu dilimpahi keberuntungan, kesehatan, dan rezeki yang berkah di setiap langkah.",
+  "defaultTheme": "dark",
+  "contact": {
+    "email": "pengurus@rt05.id",
+    "phone": "+62 812 8000 0505",
+    "address": "Sekretariat RT 05, Balai Warga",
+    "hours": "Senin – Sabtu, 08.00 – 20.00 WIB"
+  },
+  "social": {
+    "instagram": "https://instagram.com",
+    "linkedin": "",
+    "twitter": "",
+    "youtube": ""
+  },
+  "seo": {
+    "metaTitle": "RT 05 — Satu Lingkungan RT, Satu Tujuan",
+    "metaDescription": "Portal resmi lingkungan RT 05 lengkap dengan transparansi kas keuangan, kegiatan warga, dan CMS Visual Page Builder.",
+    "ogImage": "/src/assets/images/hero_studio_workspace_1798291937513.jpg"
+  }
+}

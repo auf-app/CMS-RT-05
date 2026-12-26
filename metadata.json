@@ -1,0 +1,6 @@
+{
+  "name": "Karsa CMS",
+  "description": "Website Landing Page Builder & Content Management System modern dengan visual drag-and-drop, manajemen halaman, blog, media library, dan database JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

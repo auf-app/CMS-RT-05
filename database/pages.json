@@ -1,0 +1,481 @@
+[
+  {
+    "id": "page_001",
+    "title": "Beranda",
+    "slug": "/",
+    "status": "published",
+    "isHomepage": true,
+    "seo": {
+      "title": "RT 05 — Satu Lingkungan RT, Satu Tujuan",
+      "description": "Warga RT 5 selalu dilimpahi keberuntungan, kesehatan, dan rezeki yang berkah di setiap langkah.",
+      "featuredImage": "/src/assets/images/hero_studio_workspace_1798291937513.jpg"
+    },
+    "createdAt": "2026-12-01T08:00:00.000Z",
+    "updatedAt": "2026-12-20T10:30:00.000Z",
+    "sections": [
+      {
+        "id": "sec_hero_01",
+        "type": "hero",
+        "label": "Hero Utama",
+        "hidden": false,
+        "content": {
+          "kicker": "PROFESIONAL • TERPERCAYA • BERKUALITAS",
+          "heading": "Satu Lingkungan RT,",
+          "headingAccent": "satu tujuan.",
+          "description": "\"Warga RT 5 selalu dilimpahi keberuntungan, kesehatan, dan rezeki yang berkah di setiap langkah.\"",
+          "buttonText": "Lihat Kas Keuangan v1",
+          "buttonUrl": "#layanan",
+          "secondaryButtonText": "Lihat Kas Keuangan v2",
+          "secondaryButtonUrl": "#portofolio",
+          "thirdButtonText": "Lihat Kas Kegiatan",
+          "thirdButtonUrl": "#artikel",
+          "cardKicker": "OUR COMMITMENT",
+          "cardTitle": "Guyub & Rukun.",
+          "cardFooter": "Strategi · Inovasi · Kolaborasi",
+          "bottomLeftLabel": "01 / COMPANY RT05",
+          "bottomRightLabel": "klik",
+          "image": "/src/assets/images/hero_studio_workspace_1798291937513.jpg",
+          "imageAlt": "Komitmen Guyub & Rukun RT 05"
+        },
+        "style": {
+          "background": "#f5f3ec",
+          "backgroundDark": "#0f2137",
+          "textColor": "#0f2137",
+          "textColorDark": "#f8fafc",
+          "paddingY": "lg",
+          "layout": "split"
+        }
+      },
+      {
+        "id": "sec_slider_01",
+        "type": "slider",
+        "label": "Banner Sorotan",
+        "hidden": false,
+        "content": {
+          "slides": [
+            {
+              "title": "Rancang halaman baru dengan drag & drop langsung dari browser.",
+              "subtitle": "Susun urutan section, ubah warna latar, dan pratinjau tampilan desktop maupun mobile sebelum dipublikasikan.",
+              "image": "/src/assets/images/portfolio_fintech_web_1798291937640.jpg",
+              "buttonText": "Pelajari Layanan",
+              "buttonUrl": "#layanan"
+            },
+            {
+              "title": "Sistem identitas visual konsisten untuk setiap titik temu merek.",
+              "subtitle": "Mulai dari tipografi, palet warna, hingga panduan penggunaan aset di media digital dan cetak.",
+              "image": "/src/assets/images/portfolio_brand_identity_1798291937464.jpg",
+              "buttonText": "Lihat Studi Kasus",
+              "buttonUrl": "#portofolio"
+            },
+            {
+              "title": "Performa responsif yang teruji di perangkat desktop hingga smartphone.",
+              "subtitle": "Struktur kode bersih memastikan waktu muat singkat serta pengalaman membaca yang nyaman.",
+              "image": "/src/assets/images/portfolio_mobile_product_1798291936529.jpg",
+              "buttonText": "Hubungi Tim",
+              "buttonUrl": "#kontak"
+            }
+          ]
+        },
+        "style": {
+          "background": "#eae7dc",
+          "backgroundDark": "#091524",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "md"
+        }
+      },
+      {
+        "id": "sec_about_01",
+        "type": "about",
+        "label": "Tentang Kami",
+        "hidden": false,
+        "content": {
+          "kicker": "Tentang Karsa",
+          "heading": "Kejelasan struktur selalu mengalahkan dekorasi berlebihan.",
+          "description": "Tim desainer dan insinyur kami bekerja berdampingan dengan pendiri serta tim pemasaran untuk menyederhanakan alur informasi. Setiap halaman dibangun dengan hierarki tipografi yang tegas, kontras yang ramah mata, dan panel admin yang mudah dioperasikan siapa saja.",
+          "buttonText": "Buka Halaman Profil",
+          "buttonUrl": "/tentang",
+          "image": "/src/assets/images/about_team_collaboration_1798291939903.jpg",
+          "imageAlt": "Tim Karsa Studio berdiskusi di meja kerja kayu dengan rancangan arsitektur"
+        },
+        "style": {
+          "background": "#f5f3ec",
+          "backgroundDark": "#0f2137",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "lg",
+          "layout": "split"
+        }
+      },
+      {
+        "id": "sec_services_01",
+        "type": "services",
+        "label": "Layanan",
+        "hidden": false,
+        "content": {
+          "kicker": "Layanan Utama",
+          "heading": "Pendampingan menyeluruh dari strategi hingga publikasi.",
+          "description": "Pilih cakupan kerja sesuai kebutuhan pertumbuhan bisnis Anda saat ini.",
+          "items": [
+            {
+              "id": "srv_1",
+              "title": "01. Landing Page & Konversi",
+              "description": "Arsitektur halaman pemasaran terukur dengan pesan produk yang lugas, formulir tervalidasi, dan struktur SEO rapi.",
+              "metric": "Peluncuran dalam 3–4 minggu",
+              "icon": "layout"
+            },
+            {
+              "id": "srv_2",
+              "title": "02. CMS Visual & Page Builder",
+              "description": "Panel pengelolaan konten intuitif dengan fitur drag & drop, pustaka media, blog, serta pengaturan tema terang dan gelap.",
+              "metric": "Tanpa edit kode manual",
+              "icon": "layers"
+            },
+            {
+              "id": "srv_3",
+              "title": "03. Sistem Desain & Identitas",
+              "description": "Pedoman warna, tipografi, komponen antarmuka, dan dokumentasi visual agar seluruh materi merek tetap konsisten.",
+              "metric": "Komponen siap pakai",
+              "icon": "palette"
+            },
+            {
+              "id": "srv_4",
+              "title": "04. Optimasi Performa & SEO",
+              "description": "Audit kecepatan halaman, struktur heading semantik, meta deskripsi dinamis, dan kompresi media untuk visibilitas pencarian.",
+              "metric": "Skor aksesibilitas AA",
+              "icon": "gauge"
+            }
+          ]
+        },
+        "style": {
+          "background": "#eae7dc",
+          "backgroundDark": "#091524",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "lg"
+        }
+      },
+      {
+        "id": "sec_portfolio_01",
+        "type": "portfolio",
+        "label": "Portofolio",
+        "hidden": false,
+        "content": {
+          "kicker": "Karya Terpilih",
+          "heading": "Hasil nyata dari proyek yang telah berjalan.",
+          "description": "Setiap studi kasus diukur berdasarkan peningkatan keterlibatan pengguna dan efisiensi operasional tim.",
+          "items": [
+            {
+              "id": "prt_1",
+              "category": "Platform Web",
+              "title": "Nusantara Finansial",
+              "description": "Perancangan ulang situs korporat dan kalkulator simulasi dengan panel publikasi mandiri.",
+              "metric": "+140% prospek masuk dalam 6 bulan",
+              "image": "/src/assets/images/portfolio_fintech_web_1798291937640.jpg"
+            },
+            {
+              "id": "prt_2",
+              "category": "Identitas Merek",
+              "title": "Bina Ruang Arsitektur",
+              "description": "Sistem identitas visual lengkap beserta portofolio interaktif yang dapat diperbarui per kuartal.",
+              "metric": "3,2× peningkatan waktu baca halaman",
+              "image": "/src/assets/images/portfolio_brand_identity_1798291937464.jpg"
+            },
+            {
+              "id": "prt_3",
+              "category": "Produk Mobile",
+              "title": "Surya Mobilitas",
+              "description": "Landing page peluncuran armada listrik dan alur reservasi uji kendara yang responsif.",
+              "metric": "420+ pendaftaran uji coba di bulan pertama",
+              "image": "/src/assets/images/portfolio_mobile_product_1798291936529.jpg"
+            }
+          ]
+        },
+        "style": {
+          "background": "#f5f3ec",
+          "backgroundDark": "#0f2137",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "lg"
+        }
+      },
+      {
+        "id": "sec_testimonials_01",
+        "type": "testimonials",
+        "label": "Testimoni",
+        "hidden": false,
+        "content": {
+          "kicker": "Cerita Klien",
+          "heading": "Kepercayaan dibangun dari proses yang transparan.",
+          "items": [
+            {
+              "id": "tst_1",
+              "description": "Sebelumnya tim kami harus menunggu pengembang dua hari hanya untuk mengganti banner promosi. Setelah memakai CMS ini, perubahan tayang dalam lima menit.",
+              "author": "Raka Mahendra",
+              "role": "Kepala Pemasaran",
+              "company": "Nusantara Finansial"
+            },
+            {
+              "id": "tst_2",
+              "description": "Tampilan website jauh lebih bersih dan fokus pada karya arsitektur kami. Klien lebih mudah menavigasi proyek di ponsel maupun desktop.",
+              "author": "Nadia Pramudita",
+              "role": "Direktur Kreatif",
+              "company": "Bina Ruang Arsitektur"
+            },
+            {
+              "id": "tst_3",
+              "description": "Struktur SEO dan halaman kampanye baru yang kami susun sendiri melalui page builder langsung mendongkrak jumlah pendaftaran uji kendara bulan lalu.",
+              "author": "Bima Santoso",
+              "role": "Manajer Pertumbuhan",
+              "company": "Surya Mobilitas"
+            }
+          ]
+        },
+        "style": {
+          "background": "#eae7dc",
+          "backgroundDark": "#091524",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "lg"
+        }
+      },
+      {
+        "id": "sec_blog_01",
+        "type": "blog",
+        "label": "Artikel Terbaru",
+        "hidden": false,
+        "content": {
+          "kicker": "Catatan & Wawasan",
+          "heading": "Panduan singkat seputar desain, performa, dan pengelolaan konten.",
+          "description": "Artikel di bagian ini tersinkronisasi otomatis dengan menu Blog / Artikel di Admin Panel."
+        },
+        "style": {
+          "background": "#f5f3ec",
+          "backgroundDark": "#0f2137",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "lg"
+        }
+      },
+      {
+        "id": "sec_faq_01",
+        "type": "faq",
+        "label": "Tanya Jawab",
+        "hidden": false,
+        "content": {
+          "kicker": "Pertanyaan Umum",
+          "heading": "Hal yang sering ditanyakan sebelum memulai.",
+          "items": [
+            {
+              "id": "faq_1",
+              "question": "Apakah saya perlu memahami HTML atau CSS untuk mengubah isi halaman?",
+              "answer": "Tidak perlu. Seluruh teks, gambar, warna latar, tombol, dan urutan section dapat diubah secara visual melalui Visual Page Builder di halaman /admin."
+            },
+            {
+              "id": "faq_2",
+              "question": "Apakah data halaman akan hilang saat browser ditutup atau direfresh?",
+              "answer": "Semua perubahan yang disimpan melalui panel admin ditulis langsung ke database JSON permanen di server melalui backend Express API."
+            },
+            {
+              "id": "faq_3",
+              "question": "Bagaimana cara membedakan akses antara pemilik situs dan penulis artikel?",
+              "answer": "Sistem dilengkapi tiga level peran: Super Admin (akses penuh termasuk manajemen user dan backup), Admin (mengelola halaman, konten, dan media), serta Editor (fokus pada artikel dan konten)."
+            },
+            {
+              "id": "faq_4",
+              "question": "Bisakah seluruh data website dicadangkan dan dipulihkan kembali?",
+              "answer": "Ya. Melalui menu Backup & Restore, Super Admin dapat mengekspor seluruh database JSON dalam satu file dan mengimpornya kembali dengan validasi struktur otomatis."
+            }
+          ]
+        },
+        "style": {
+          "background": "#eae7dc",
+          "backgroundDark": "#091524",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "lg"
+        }
+      },
+      {
+        "id": "sec_contact_01",
+        "type": "contact",
+        "label": "Kontak",
+        "hidden": false,
+        "content": {
+          "kicker": "Mulai Diskusi",
+          "heading": "Ceritakan kebutuhan website atau kampanye Anda.",
+          "description": "Kirim pesan melalui formulir di samping. Tim kami akan membalas dalam satu hari kerja.",
+          "email": "halo@karsastudio.id",
+          "phone": "+62 21 5098 2140",
+          "address": "Jl. Kemang Raya No. 48, Jakarta Selatan",
+          "submitLabel": "Kirim Pesan"
+        },
+        "style": {
+          "background": "#f5f3ec",
+          "backgroundDark": "#0f2137",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "lg"
+        }
+      }
+    ]
+  },
+  {
+    "id": "page_002",
+    "title": "Tentang Kami",
+    "slug": "/tentang",
+    "status": "published",
+    "isHomepage": false,
+    "seo": {
+      "title": "Tentang Karsa Studio",
+      "description": "Profil tim, prinsip kerja, dan pendekatan desain kami dalam membangun website modern.",
+      "featuredImage": "/src/assets/images/about_team_collaboration_1798291939903.jpg"
+    },
+    "createdAt": "2026-12-03T09:15:00.000Z",
+    "updatedAt": "2026-12-18T14:20:00.000Z",
+    "sections": [
+      {
+        "id": "sec_about_page_hero",
+        "type": "about",
+        "label": "Profil Studio",
+        "hidden": false,
+        "content": {
+          "kicker": "Tentang Kami",
+          "heading": "Membangun fondasi digital yang rapi agar bisnis bisa bergerak cepat.",
+          "description": "Didirikan di Jakarta pada 2021, Karsa Studio menggabungkan ketelitian desain editorial dengan arsitektur web modern. Kami percaya setiap tim berhak memiliki kendali penuh atas konten mereka sendiri tanpa bergantung pada antrean teknis.",
+          "buttonText": "Hubungi Kami",
+          "buttonUrl": "/#kontak",
+          "image": "/src/assets/images/about_team_collaboration_1798291939903.jpg",
+          "imageAlt": "Suasana kerja tim Karsa Studio"
+        },
+        "style": {
+          "background": "#f5f3ec",
+          "backgroundDark": "#0f2137",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "lg"
+        }
+      },
+      {
+        "id": "sec_about_page_custom",
+        "type": "custom",
+        "label": "Prinsip Kerja",
+        "hidden": false,
+        "content": {
+          "heading": "Tiga prinsip yang memandu setiap proyek",
+          "blocks": [
+            {
+              "id": "blk_1",
+              "type": "card",
+              "props": {
+                "heading": "Kecepatan & Aksesibilitas",
+                "text": "Kontras warna teruji, tipografi proporsional, dan waktu muat ringan di perangkat seluler."
+              }
+            },
+            {
+              "id": "blk_2",
+              "type": "card",
+              "props": {
+                "heading": "Kemandirian Konten",
+                "text": "Seluruh halaman, artikel, media, dan navigasi dapat diubah langsung dari dashboard visual."
+              }
+            },
+            {
+              "id": "blk_3",
+              "type": "button",
+              "props": {
+                "text": "Kembali ke Beranda",
+                "url": "/",
+                "variant": "primary",
+                "align": "left"
+              }
+            }
+          ]
+        },
+        "style": {
+          "background": "#eae7dc",
+          "backgroundDark": "#091524",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "md"
+        }
+      }
+    ]
+  },
+  {
+    "id": "page_003",
+    "title": "Promo Akhir Tahun",
+    "slug": "/promo-akhir-tahun",
+    "status": "draft",
+    "isHomepage": false,
+    "seo": {
+      "title": "Promo Pembuatan Website Akhir Tahun",
+      "description": "Halaman draf kampanye khusus akhir tahun untuk layanan landing page dan CMS.",
+      "featuredImage": "/src/assets/images/portfolio_fintech_web_1798291937640.jpg"
+    },
+    "createdAt": "2026-12-21T11:00:00.000Z",
+    "updatedAt": "2026-12-22T09:45:00.000Z",
+    "sections": [
+      {
+        "id": "sec_promo_hero",
+        "type": "hero",
+        "label": "Hero Promo",
+        "hidden": false,
+        "content": {
+          "kicker": "Draf Kampanye · Desember 2026",
+          "heading": "Paket redesign landing page lengkap dengan pelatihan CMS untuk tim.",
+          "description": "Halaman ini masih berstatus Draf dan belum tampil ke pengunjung publik sebelum Anda mengubah statusnya menjadi Published.",
+          "buttonText": "Ambil Kuota",
+          "buttonUrl": "/#kontak",
+          "image": "/src/assets/images/portfolio_fintech_web_1798291937640.jpg",
+          "imageAlt": "Pratinjau antarmuka website modern pada laptop"
+        },
+        "style": {
+          "background": "#f5f3ec",
+          "backgroundDark": "#0f2137",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "lg"
+        }
+      }
+    ]
+  },
+  {
+    "id": "page_004",
+    "title": "Kas RT Iframe (Full Page)",
+    "slug": "/kas-iframe",
+    "status": "draft",
+    "isHomepage": false,
+    "seo": {
+      "title": "Laporan Kas RT 05 (Iframe Full Page)",
+      "description": "Contoh halaman Iframe Full Page yang dapat diisi tautan laporan keuangan eksternal atau dashboard.",
+      "featuredImage": "/src/assets/images/hero_studio_workspace_1798291937513.jpg"
+    },
+    "createdAt": "2026-12-24T08:00:00.000Z",
+    "updatedAt": "2026-12-24T08:00:00.000Z",
+    "sections": [
+      {
+        "id": "sec_iframe_01",
+        "type": "iframe",
+        "label": "Iframe Full Page",
+        "hidden": false,
+        "content": {
+          "heading": "Laporan Kas Keuangan RT 05",
+          "iframeUrl": "",
+          "iframeTitle": "Dashboard Kas RT 05",
+          "iframeHeight": "full",
+          "iframeCustomHeight": 760,
+          "iframeFullBleed": true,
+          "iframeAllowFullscreen": true
+        },
+        "style": {
+          "background": "#f5f3ec",
+          "backgroundDark": "#0f2137",
+          "textColor": "#0f2137",
+          "textColorDark": "#f5f3ec",
+          "paddingY": "sm"
+        }
+      }
+    ]
+  }
+]

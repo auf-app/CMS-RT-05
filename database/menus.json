@@ -1,0 +1,37 @@
+[
+  {
+    "id": "menu_1",
+    "label": "Beranda",
+    "url": "/",
+    "location": "both",
+    "order": 0
+  },
+  {
+    "id": "menu_2",
+    "label": "Tentang",
+    "url": "/#tentang",
+    "location": "both",
+    "order": 1
+  },
+  {
+    "id": "menu_3",
+    "label": "Layanan",
+    "url": "/#layanan",
+    "location": "both",
+    "order": 2
+  },
+  {
+    "id": "menu_4",
+    "label": "Kegiatan",
+    "url": "/#portofolio",
+    "location": "both",
+    "order": 3
+  },
+  {
+    "id": "menu_5",
+    "label": "Kontak",
+    "url": "/#kontak",
+    "location": "both",
+    "order": 4
+  }
+]
