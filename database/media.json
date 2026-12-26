@@ -1,0 +1,62 @@
+[
+  {
+    "id": "med_001",
+    "name": "Ruang Kerja Studio Utama",
+    "filename": "hero_studio_workspace_1798291937513.jpg",
+    "url": "/assets/images/hero_studio_workspace_1798291937513.jpg",
+    "mimeType": "image/jpeg",
+    "kind": "image",
+    "size": 284120,
+    "category": "Hero",
+    "uploadedBy": "System",
+    "createdAt": "2026-12-01T08:00:00.000Z"
+  },
+  {
+    "id": "med_002",
+    "name": "Antarmuka Web Finansial",
+    "filename": "portfolio_fintech_web_1798291937640.jpg",
+    "url": "/assets/images/portfolio_fintech_web_1798291937640.jpg",
+    "mimeType": "image/jpeg",
+    "kind": "image",
+    "size": 196400,
+    "category": "Portofolio",
+    "uploadedBy": "System",
+    "createdAt": "2026-12-02T08:00:00.000Z"
+  },
+  {
+    "id": "med_003",
+    "name": "Identitas Visual & Stationery",
+    "filename": "portfolio_brand_identity_1798291937464.jpg",
+    "url": "/assets/images/portfolio_brand_identity_1798291937464.jpg",
+    "mimeType": "image/jpeg",
+    "kind": "image",
+    "size": 215800,
+    "category": "Portofolio",
+    "uploadedBy": "System",
+    "createdAt": "2026-12-03T08:00:00.000Z"
+  },
+  {
+    "id": "med_004",
+    "name": "Produk Mobile Minimalis",
+    "filename": "portfolio_mobile_product_1798291936529.jpg",
+    "url": "/assets/images/portfolio_mobile_product_1798291936529.jpg",
+    "mimeType": "image/jpeg",
+    "kind": "image",
+    "size": 182300,
+    "category": "Portofolio",
+    "uploadedBy": "System",
+    "createdAt": "2026-12-04T08:00:00.000Z"
+  },
+  {
+    "id": "med_005",
+    "name": "Kolaborasi Tim Studio",
+    "filename": "about_team_collaboration_1798291939903.jpg",
+    "url": "/assets/images/about_team_collaboration_1798291939903.jpg",
+    "mimeType": "image/jpeg",
+    "kind": "image",
+    "size": 264500,
+    "category": "Tim",
+    "uploadedBy": "System",
+    "createdAt": "2026-12-05T08:00:00.000Z"
+  }
+]

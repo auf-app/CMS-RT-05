@@ -8,7 +8,7 @@
     "seo": {
       "title": "RT 05 — Satu Lingkungan RT, Satu Tujuan",
       "description": "Warga RT 5 selalu dilimpahi keberuntungan, kesehatan, dan rezeki yang berkah di setiap langkah.",
-      "featuredImage": "/src/assets/images/hero_studio_workspace_1798291937513.jpg"
+      "featuredImage": "/assets/images/hero_studio_workspace_1798291937513.jpg"
     },
     "createdAt": "2026-12-01T08:00:00.000Z",
     "updatedAt": "2026-12-20T10:30:00.000Z",
@@ -34,7 +34,7 @@
           "cardFooter": "Strategi · Inovasi · Kolaborasi",
           "bottomLeftLabel": "01 / COMPANY RT05",
           "bottomRightLabel": "klik",
-          "image": "/src/assets/images/hero_studio_workspace_1798291937513.jpg",
+          "image": "/assets/images/hero_studio_workspace_1798291937513.jpg",
           "imageAlt": "Komitmen Guyub & Rukun RT 05"
         },
         "style": {
@@ -56,21 +56,21 @@
             {
               "title": "Rancang halaman baru dengan drag & drop langsung dari browser.",
               "subtitle": "Susun urutan section, ubah warna latar, dan pratinjau tampilan desktop maupun mobile sebelum dipublikasikan.",
-              "image": "/src/assets/images/portfolio_fintech_web_1798291937640.jpg",
+              "image": "/assets/images/portfolio_fintech_web_1798291937640.jpg",
               "buttonText": "Pelajari Layanan",
               "buttonUrl": "#layanan"
             },
             {
               "title": "Sistem identitas visual konsisten untuk setiap titik temu merek.",
               "subtitle": "Mulai dari tipografi, palet warna, hingga panduan penggunaan aset di media digital dan cetak.",
-              "image": "/src/assets/images/portfolio_brand_identity_1798291937464.jpg",
+              "image": "/assets/images/portfolio_brand_identity_1798291937464.jpg",
               "buttonText": "Lihat Studi Kasus",
               "buttonUrl": "#portofolio"
             },
             {
               "title": "Performa responsif yang teruji di perangkat desktop hingga smartphone.",
               "subtitle": "Struktur kode bersih memastikan waktu muat singkat serta pengalaman membaca yang nyaman.",
-              "image": "/src/assets/images/portfolio_mobile_product_1798291936529.jpg",
+              "image": "/assets/images/portfolio_mobile_product_1798291936529.jpg",
               "buttonText": "Hubungi Tim",
               "buttonUrl": "#kontak"
             }
@@ -95,7 +95,7 @@
           "description": "Tim desainer dan insinyur kami bekerja berdampingan dengan pendiri serta tim pemasaran untuk menyederhanakan alur informasi. Setiap halaman dibangun dengan hierarki tipografi yang tegas, kontras yang ramah mata, dan panel admin yang mudah dioperasikan siapa saja.",
           "buttonText": "Buka Halaman Profil",
           "buttonUrl": "/tentang",
-          "image": "/src/assets/images/about_team_collaboration_1798291939903.jpg",
+          "image": "/assets/images/about_team_collaboration_1798291939903.jpg",
           "imageAlt": "Tim Karsa Studio berdiskusi di meja kerja kayu dengan rancangan arsitektur"
         },
         "style": {
@@ -171,7 +171,7 @@
               "title": "Nusantara Finansial",
               "description": "Perancangan ulang situs korporat dan kalkulator simulasi dengan panel publikasi mandiri.",
               "metric": "+140% prospek masuk dalam 6 bulan",
-              "image": "/src/assets/images/portfolio_fintech_web_1798291937640.jpg"
+              "image": "/assets/images/portfolio_fintech_web_1798291937640.jpg"
             },
             {
               "id": "prt_2",
@@ -179,7 +179,7 @@
               "title": "Bina Ruang Arsitektur",
               "description": "Sistem identitas visual lengkap beserta portofolio interaktif yang dapat diperbarui per kuartal.",
               "metric": "3,2× peningkatan waktu baca halaman",
-              "image": "/src/assets/images/portfolio_brand_identity_1798291937464.jpg"
+              "image": "/assets/images/portfolio_brand_identity_1798291937464.jpg"
             },
             {
               "id": "prt_3",
@@ -187,7 +187,7 @@
               "title": "Surya Mobilitas",
               "description": "Landing page peluncuran armada listrik dan alur reservasi uji kendara yang responsif.",
               "metric": "420+ pendaftaran uji coba di bulan pertama",
-              "image": "/src/assets/images/portfolio_mobile_product_1798291936529.jpg"
+              "image": "/assets/images/portfolio_mobile_product_1798291936529.jpg"
             }
           ]
         },
@@ -329,7 +329,7 @@
     "seo": {
       "title": "Tentang Karsa Studio",
       "description": "Profil tim, prinsip kerja, dan pendekatan desain kami dalam membangun website modern.",
-      "featuredImage": "/src/assets/images/about_team_collaboration_1798291939903.jpg"
+      "featuredImage": "/assets/images/about_team_collaboration_1798291939903.jpg"
     },
     "createdAt": "2026-12-03T09:15:00.000Z",
     "updatedAt": "2026-12-18T14:20:00.000Z",
@@ -345,7 +345,7 @@
           "description": "Didirikan di Jakarta pada 2021, Karsa Studio menggabungkan ketelitian desain editorial dengan arsitektur web modern. Kami percaya setiap tim berhak memiliki kendali penuh atas konten mereka sendiri tanpa bergantung pada antrean teknis.",
           "buttonText": "Hubungi Kami",
           "buttonUrl": "/#kontak",
-          "image": "/src/assets/images/about_team_collaboration_1798291939903.jpg",
+          "image": "/assets/images/about_team_collaboration_1798291939903.jpg",
           "imageAlt": "Suasana kerja tim Karsa Studio"
         },
         "style": {
@@ -411,7 +411,7 @@
     "seo": {
       "title": "Promo Pembuatan Website Akhir Tahun",
       "description": "Halaman draf kampanye khusus akhir tahun untuk layanan landing page dan CMS.",
-      "featuredImage": "/src/assets/images/portfolio_fintech_web_1798291937640.jpg"
+      "featuredImage": "/assets/images/portfolio_fintech_web_1798291937640.jpg"
     },
     "createdAt": "2026-12-21T11:00:00.000Z",
     "updatedAt": "2026-12-22T09:45:00.000Z",
@@ -427,7 +427,7 @@
           "description": "Halaman ini masih berstatus Draf dan belum tampil ke pengunjung publik sebelum Anda mengubah statusnya menjadi Published.",
           "buttonText": "Ambil Kuota",
           "buttonUrl": "/#kontak",
-          "image": "/src/assets/images/portfolio_fintech_web_1798291937640.jpg",
+          "image": "/assets/images/portfolio_fintech_web_1798291937640.jpg",
           "imageAlt": "Pratinjau antarmuka website modern pada laptop"
         },
         "style": {
@@ -449,7 +449,7 @@
     "seo": {
       "title": "Laporan Kas RT 05 (Iframe Full Page)",
       "description": "Contoh halaman Iframe Full Page yang dapat diisi tautan laporan keuangan eksternal atau dashboard.",
-      "featuredImage": "/src/assets/images/hero_studio_workspace_1798291937513.jpg"
+      "featuredImage": "/assets/images/hero_studio_workspace_1798291937513.jpg"
     },
     "createdAt": "2026-12-24T08:00:00.000Z",
     "updatedAt": "2026-12-24T08:00:00.000Z",

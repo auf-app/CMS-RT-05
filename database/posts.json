@@ -1,0 +1,44 @@
+[
+  {
+    "id": "post_001",
+    "title": "Menyusun Struktur Landing Page yang Jelas dalam Lima Bagian",
+    "slug": "struktur-landing-page-lima-bagian",
+    "excerpt": "Alur proposisi nilai, bukti nyata, hingga ajakan bertindak agar pengunjung memahami layanan Anda tanpa kebingungan.",
+    "content": "Sebuah landing page yang efektif jarang membutuhkan puluhan blok yang bersaing menarik perhatian. Mulai dengan proposisi nilai tunggal di bagian hero, lalu jelaskan cara kerja layanan secara ringkas menggunakan penomoran editorial yang mudah dipindai.\n\nSetelah klaim utama tersampaikan, tempatkan bukti nyata berupa studi kasus berangka atau testimoni yang dapat diatribusikan tepat di bawahnya. Jarak yang dekat antara klaim dan bukti membantu pembaca mengambil keputusan dengan tenang.\n\nTutup halaman dengan pertanyaan umum yang menjawab keraguan praktis serta formulir kontak minimalis yang langsung memberikan konfirmasi setelah dikirim.",
+    "category": "Desain Web",
+    "featuredImage": "/assets/images/portfolio_fintech_web_1798291937640.jpg",
+    "author": "Nadia Pramudita",
+    "status": "published",
+    "readTime": "4 menit baca",
+    "publishedAt": "2026-12-14T09:00:00.000Z",
+    "updatedAt": "2026-12-14T09:00:00.000Z"
+  },
+  {
+    "id": "post_002",
+    "title": "Panduan Tipografi dan Kontras untuk Tema Terang & Gelap",
+    "slug": "panduan-tipografi-kontras-dual-theme",
+    "excerpt": "Cara menjaga keterbacaan teks saat pengguna beralih antara mode terang dan mode gelap di perangkat berbeda.",
+    "content": "Banyak website mengalami penurunan keterbacaan ketika mode gelap diaktifkan secara asal. Kunci utamanya adalah memisahkan permukaan latar belakang dengan perbedaan kecerahan yang lembut—hindari hitam pekat murni jika tidak dibutuhkan, dan gunakan kontras minimal 4.5:1 untuk teks isi.\n\nPada permukaan gelap, teks berwarna terang cenderung terlihat lebih tipis di layar. Sedikit penyesuaian berat huruf dan spasi antarbaris membuat paragraf panjang jauh lebih nyaman dibaca di malam hari.",
+    "category": "UI/UX",
+    "featuredImage": "/assets/images/portfolio_brand_identity_1798291937464.jpg",
+    "author": "Raka Mahendra",
+    "status": "published",
+    "readTime": "5 menit baca",
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "updatedAt": "2026-12-08T09:00:00.000Z"
+  },
+  {
+    "id": "post_003",
+    "title": "Checklist Teknis Sebelum Mempublikasikan Halaman Kampanye",
+    "slug": "checklist-publikasi-halaman-kampanye",
+    "excerpt": "Lima pemeriksaan cepat terkait SEO Title, meta deskripsi, tautan tombol, dan tampilan mobile sebelum tayang.",
+    "content": "Sebelum menekan tombol Publish pada halaman baru, luangkan dua menit untuk memastikan judul SEO dan meta deskripsi mencerminkan tawaran utama halaman tersebut.\n\nPeriksa pula setiap tautan tombol agar mengarah ke slug halaman yang aktif, uji pengiriman formulir kontak, dan gunakan pratinjau ukuran Tablet serta Mobile di Visual Page Builder untuk memastikan tidak ada teks yang terpotong.",
+    "category": "Strategi Konten",
+    "featuredImage": "/assets/images/portfolio_mobile_product_1798291936529.jpg",
+    "author": "Bima Santoso",
+    "status": "published",
+    "readTime": "3 menit baca",
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "updatedAt": "2026-12-02T09:00:00.000Z"
+  }
+]
